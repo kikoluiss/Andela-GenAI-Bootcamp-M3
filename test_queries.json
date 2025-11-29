@@ -1,0 +1,44 @@
+{
+  "tests": [
+    {
+      "q": "How do I update my direct deposit for payroll?",
+      "intent": "hr"
+    },
+    {
+      "q": "My server shows 'disk full' after logrotate. How to fix?",
+      "intent": "tech"
+    },
+    {
+      "q": "What's the process to submit an invoice?",
+      "intent": "finance"
+    },
+    {
+      "q": "How many vacation days do I have?",
+      "intent": "hr"
+    },
+    {
+      "q": "Database connection times out during peak hours.",
+      "intent": "tech"
+    },
+    {
+      "q": "What's the company policy for travel reimbursement?",
+      "intent": "finance"
+    },
+    {
+      "q": "How do I request parental leave?",
+      "intent": "hr"
+    },
+    {
+      "q": "How to configure the CI pipeline for deployments?",
+      "intent": "tech"
+    },
+    {
+      "q": "How is sales tax handled for cross-border invoices?",
+      "intent": "finance"
+    },
+    {
+      "q": "I forgot my laptop encryption password \u2014 who to contact?",
+      "intent": "tech"
+    }
+  ]
+}

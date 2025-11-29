@@ -1,0 +1,340 @@
+# **Comprehensive Technological FAQ – IT Operations, Security, and Digital Infrastructure**
+
+---
+
+### **Q1. What are the core responsibilities of the IT Operations Department?**
+
+The IT Operations Department ensures the reliability, scalability, and security of the company’s entire digital infrastructure. This includes network connectivity, cloud resources, endpoint management, data storage, and cybersecurity defense. The team operates on a “follow-the-sun” model, with global coverage to minimize downtime.
+Key functions include **infrastructure monitoring**, **incident response**, **software deployment**, **asset lifecycle management**, and **user support**.
+
+Operations engineers monitor real-time metrics across all business-critical systems via centralized dashboards using tools such as Prometheus, Grafana, and Datadog. Each alert is triaged according to impact and priority.
+The department collaborates with Information Security for vulnerability management, DevOps for CI/CD pipelines, and Finance for software license compliance.
+
+Service Level Agreements (SLAs) define response and resolution times, ensuring predictable IT performance. The department’s mission is not only to maintain uptime but also to enable innovation safely—bridging operational efficiency with strategic digital transformation goals.
+
+---
+
+### **Q2. How does the company ensure business continuity during major IT disruptions?**
+
+Business continuity planning (BCP) is built around three pillars: **redundancy**, **resilience**, and **response**.
+Every critical business system—email, ERP, CRM, cloud compute, and storage—has failover architecture in place. Redundant links connect data centers across multiple regions, and DNS-level load balancing distributes network traffic dynamically.
+
+All servers are configured with automatic backups, replication, and snapshot schedules based on Recovery Point Objectives (RPO) and Recovery Time Objectives (RTO). The IT Operations Team conducts quarterly failover drills to simulate disaster scenarios and validate recovery procedures.
+
+During a disruption, the **Incident Command System (ICS)** activates. This structured hierarchy assigns roles: Incident Commander, Communications Lead, Technical Specialist, and Business Liaison. Communication templates and escalation protocols ensure clear updates to leadership and employees.
+
+After restoration, a **Post-Incident Review (PIR)** documents the root cause, corrective actions, and mitigation strategies to prevent recurrence. All findings feed into the company’s continuous improvement cycle.
+
+---
+
+### **Q3. What are the cybersecurity principles employees must follow daily?**
+
+Cybersecurity is a shared responsibility across the organization. Every employee plays a critical role in protecting company assets. The **Five Core Principles** are:
+
+1. **Zero Trust Mindset:** Never assume trust based on network location or user identity. Always verify explicitly.
+2. **Data Minimization:** Store only the data necessary for your task; delete sensitive files after use.
+3. **Multi-Factor Authentication (MFA):** Required for all corporate accounts and privileged systems.
+4. **Secure Communication:** Use encrypted email, VPN, and approved messaging tools for all business communications.
+5. **Awareness:** Report suspicious emails, USB devices, or unauthorized software immediately to the Security Operations Center (SOC).
+
+Quarterly phishing simulations are conducted to test employee vigilance. Completion of annual cybersecurity awareness training is mandatory. Employees failing multiple phishing tests may face mandatory retraining.
+
+---
+
+### **Q4. How are credentials and passwords managed across enterprise systems?**
+
+The company uses a centralized **Identity and Access Management (IAM)** platform integrated with Single Sign-On (SSO) and role-based access control (RBAC).
+Passwords must comply with corporate complexity standards: at least 12 characters, mixed-case letters, numbers, and symbols. Passwords expire every 90 days, and reuse of previous 10 passwords is prohibited.
+
+For privileged accounts (administrators, developers, finance officers), credentials are managed through a **Privileged Access Management (PAM)** system. This ensures that administrative sessions are audited, recorded, and time-limited.
+Employees must never share passwords or use personal credentials for business systems. If password compromise is suspected, reset it immediately and notify the SOC.
+
+All APIs and system integrations use secret rotation policies. Developers must store tokens in secure vaults, never in code repositories.
+
+---
+
+### **Q5. How is the IT helpdesk structured, and how should employees request assistance?**
+
+The **IT Service Desk** operates 24/7 through a ticket-based system accessible via the **IT Support Portal** or directly from Slack using the “/helpdesk” command.
+Requests are categorized by type: access issues, software support, hardware failures, and new setup requests. Each ticket is assigned a priority based on business impact.
+
+* **P1 (Critical):** System outage or data loss – Immediate response.
+* **P2 (High):** Department-level disruption – Response within 2 hours.
+* **P3 (Medium):** Individual issue – Response within 1 business day.
+* **P4 (Low):** General queries or requests – Response within 3 business days.
+
+All tickets include automated progress tracking, escalation paths, and satisfaction surveys after closure.
+The IT helpdesk aims to resolve 80% of incidents within first contact (First Call Resolution Rate).
+
+---
+
+### **Q6. How is software deployed and maintained within the organization?**
+
+Software deployment follows the **Continuous Integration / Continuous Deployment (CI/CD)** model managed through Jenkins, GitHub Actions, and ArgoCD pipelines.
+Code commits undergo automated linting, unit testing, and static analysis before merging. Production deployments require approval from designated release managers.
+
+All production environments are containerized using Docker and orchestrated via Kubernetes clusters. Infrastructure is defined through Terraform for reproducibility.
+Versioning and rollback mechanisms ensure safe updates, and monitoring systems alert DevOps teams on anomaly detection post-deployment.
+
+Every quarter, IT performs a software inventory audit, ensuring all versions meet patch and compliance levels. Deprecated software is removed automatically from endpoints.
+
+---
+
+### **Q7. What network monitoring tools and practices are in place?**
+
+The company leverages a combination of **SNMP**, **NetFlow**, and **Syslog** data streams for real-time network visibility. Network performance metrics—latency, jitter, bandwidth utilization—are aggregated in a Grafana dashboard.
+The **Network Operations Center (NOC)** maintains a 99.99% uptime goal for corporate networks.
+All routers, switches, and firewalls are monitored using automation scripts that detect interface errors, unauthorized configuration changes, and DDoS attempts.
+
+Network configurations are backed up nightly and validated through checksum comparisons.
+Incident alerts are triaged through PagerDuty and assigned to on-call engineers. The company’s proactive monitoring framework has reduced mean time to resolution (MTTR) by 38% over the past fiscal year.
+
+---
+
+### **Q8. How are corporate endpoints (laptops, mobiles) secured?**
+
+Every endpoint is provisioned with an **Endpoint Detection and Response (EDR)** agent and centralized Mobile Device Management (MDM) configuration.
+Key controls include:
+
+* Full-disk encryption (BitLocker, FileVault)
+* Automatic OS and antivirus updates
+* USB device restrictions
+* Remote wipe capability for lost devices
+
+Corporate laptops are bound to domain policies that enforce password strength, screen lock, and inactivity timeouts.
+Mobile devices must be enrolled in MDM to access corporate email and Slack. Non-compliant devices are quarantined automatically.
+
+---
+
+### **Q9. What should I do if I suspect malware on my computer?**
+
+If malware infection is suspected (e.g., abnormal performance, unknown processes, or phishing pop-ups), **disconnect immediately** from the internet and corporate VPN.
+Next, contact the IT Security Team using your phone or another device.
+The Security Operations Center (SOC) will perform:
+
+1. A forensic scan using endpoint telemetry.
+2. Isolation of the affected host from the network.
+3. Eradication and recovery through clean image deployment.
+
+You must not attempt manual deletion or antivirus reinstallation; this can destroy forensic evidence. The SOC maintains detailed records for compliance reporting.
+
+---
+
+### **Q10. How does the company handle software license compliance?**
+
+Software licenses are centrally managed through the **Software Asset Management (SAM)** program.
+All procurement requests must go through the IT Procurement Portal for tracking. The SAM tool monitors active installs, version history, and license expiration dates.
+Unauthorized software installs are blocked by endpoint policy. Annual audits are performed in collaboration with Finance to prevent overuse or unlicensed deployment.
+Violations may result in disciplinary action, and cost recovery may be charged to the violating department.
+
+---
+
+### **Q11. How are IT assets tracked and disposed of securely?**
+
+Every hardware asset receives a unique barcode during provisioning. The **Asset Lifecycle Management System (ALMS)** tracks ownership, location, and warranty status.
+When devices reach end-of-life, IT sanitizes drives using NIST 800-88 standards. Certificates of destruction are logged for audit purposes.
+Reusable devices are reimaged and redeployed when possible. Obsolete equipment is recycled through certified e-waste vendors that comply with environmental regulations.
+
+---
+
+### **Q12. How does IT evaluate and approve new technology vendors?**
+
+Vendor evaluation follows a structured **Technology Procurement Policy**:
+
+1. **Business Justification:** Department submits a use case and ROI analysis.
+2. **Security Review:** IT Security assesses data protection, encryption, and compliance posture.
+3. **Integration Feasibility:** Solutions Architecture validates compatibility with existing systems.
+4. **Legal Review:** Procurement and Legal finalize contracts, ensuring NDA, DPA, and SLA coverage.
+
+Only vendors passing the risk assessment and security audit are approved. All integrations are sandboxed before production deployment.
+
+---
+
+### **Q13. What is the corporate cloud architecture strategy?**
+
+The company uses a **hybrid multi-cloud** model combining AWS, Azure, and on-prem data centers.
+AWS handles compute-intensive workloads, Azure hosts Microsoft ecosystem services, and on-prem servers manage legacy ERP and file storage.
+Key principles:
+
+* **Infrastructure as Code (IaC):** All resources provisioned via Terraform.
+* **Scalability:** Auto-scaling groups handle variable demand.
+* **Security:** Segregated VPCs and network peering for isolation.
+* **Cost Optimization:** Reserved instances and spot pricing tracked by FinOps dashboards.
+
+Cloud accounts follow a shared responsibility model—IT governs security, while business units manage their data.
+
+---
+
+### **Q14. How does the company protect against insider threats?**
+
+The **Insider Threat Management Program (ITMP)** combines behavioral analytics and policy enforcement.
+User activity logs are correlated across email, endpoint, and cloud access to identify anomalies.
+High-risk indicators include large data exports, mass file deletions, or unusual login patterns.
+Any alert triggers a silent investigation by the SOC, coordinated with HR and Legal.
+Regular awareness campaigns reinforce data handling ethics and confidentiality expectations.
+
+---
+
+### **Q15. How is network access controlled for contractors and vendors?**
+
+External users are provisioned with **temporary, restricted accounts** with access only to required systems.
+Network segmentation ensures contractors operate in isolated VLANs without access to internal corporate data.
+All external access requires MFA and VPN connections monitored by firewalls.
+Accounts automatically expire after project completion.
+
+Vendor onboarding includes signing of the Acceptable Use Policy (AUP), outlining consequences for policy violations.
+
+---
+
+### **Q16. How does the company ensure secure software development (DevSecOps)?**
+
+Security is embedded into every stage of the development lifecycle:
+
+1. **Code Review:** Developers must complete peer reviews before merging.
+2. **Static Analysis:** Automated scans detect vulnerabilities such as SQL injection.
+3. **Dependency Management:** All open-source libraries are verified against CVE databases.
+4. **Container Security:** Docker images undergo vulnerability scanning.
+5. **Runtime Protection:** WAF and API gateways defend against exploit attempts.
+
+Quarterly “Red Team” exercises simulate real-world attacks to identify weak points in code and infrastructure.
+
+---
+
+### **Q17. How does IT handle email security and spam filtering?**
+
+The company uses advanced threat protection gateways integrating AI-based filtering and sandboxing.
+All inbound emails are scanned for malicious URLs, attachments, and spoofing attempts.
+Domain-based Message Authentication, Reporting, and Conformance (**DMARC**) prevents unauthorized domain impersonation.
+Suspicious messages are quarantined automatically, and users can release false positives through the Security Portal.
+
+---
+
+### **Q18. What are the approved tools for remote work and teleconferencing?**
+
+Remote collaboration is managed through Microsoft Teams, Zoom (enterprise edition), and Slack.
+All conferencing software is integrated with SSO and encrypted via TLS 1.3.
+Employees must avoid using personal accounts or recording meetings without participant consent.
+Sensitive discussions (e.g., legal, financial) should use Teams’ private channels with limited access.
+
+---
+
+### **Q19. How does IT track and improve service performance?**
+
+Service performance is measured using **Key Performance Indicators (KPIs)**:
+
+* Uptime and SLA compliance
+* Mean Time to Detect (MTTD)
+* Mean Time to Resolve (MTTR)
+* Ticket Resolution Rates
+* User Satisfaction Scores (CSAT)
+
+Monthly reports are presented to the CIO and departmental heads.
+Continuous improvement initiatives, such as automation and AI-assisted triage, have reduced response times by 25% year-over-year.
+
+---
+
+### **Q20. How are IoT devices managed within the corporate network?**
+
+IoT devices (printers, smart cameras, sensors) are isolated in a **dedicated VLAN** with restricted internet access.
+Each device is assigned a static IP and enrolled in the IoT Management Console for monitoring.
+Firmware updates are scheduled quarterly. Unauthorized IoT device connections are automatically blocked by the NAC system.
+
+---
+
+### **Q21. What protocols are in place for system decommissioning and data migration?**
+
+Before decommissioning a system, data is exported, validated, and securely migrated.
+Retired systems undergo:
+
+1. Data extraction and verification.
+2. Environment shutdown with audit logging.
+3. Drive sanitization following NIST standards.
+4. Archival of system documentation for compliance.
+
+The Change Advisory Board (CAB) reviews and approves all decommission plans.
+
+---
+
+### **Q22. How does IT ensure accessibility and inclusivity in technology deployment?**
+
+All corporate platforms comply with **WCAG 2.1 AA** accessibility standards.
+Employee software requests for assistive technologies are prioritized by the Service Desk.
+Internal tools are tested for screen reader compatibility, color contrast, and keyboard navigation.
+Accessibility champions in each department gather feedback to drive continuous inclusion improvements.
+
+---
+
+### **Q23. How are IT projects prioritized and governed?**
+
+All projects are reviewed quarterly by the **Technology Governance Committee (TGC)**, consisting of senior IT, Finance, and Operations leaders.
+Evaluation criteria include business impact, risk, cost-benefit analysis, and strategic alignment.
+Approved projects follow the **PMO Framework** with milestones, KPIs, and stakeholder reporting.
+Project progress is tracked in Jira, with executive summaries distributed monthly.
+
+---
+
+### **Q24. How does IT contribute to sustainability initiatives?**
+
+The IT department supports the company’s environmental goals through:
+
+* Server virtualization to reduce hardware footprint.
+* Cloud resource optimization to minimize idle consumption.
+* E-waste recycling through certified vendors.
+* Energy-efficient data centers powered by renewable sources.
+
+Annual sustainability reports quantify IT’s carbon reduction contributions.
+
+---
+
+### **Q25. What is the policy for software testing in production environments?**
+
+Testing in production is strictly controlled. Only authorized release engineers may enable test flags or deploy A/B experiments.
+All changes must include rollback scripts, monitoring alerts, and communication plans.
+Unauthorized tests in production are considered security violations subject to disciplinary action.
+
+---
+
+### **Q26. How does IT ensure compliance with global standards (ISO, SOC, NIST)?**
+
+The organization adheres to ISO 27001 for information security management and SOC 2 Type II for operational controls.
+Policies align with NIST CSF and CIS benchmarks.
+Internal audits occur twice a year, and external audits annually.
+Compliance findings are logged in the Risk Management System, tracked to closure by responsible stakeholders.
+
+---
+
+### **Q27. What are the approved communication channels for IT incidents?**
+
+* **Slack:** #it-status for updates
+* **Email:** [it-ops@company.com](mailto:it-ops@company.com) for critical alerts
+* **Dashboard:** Real-time status at status.company.com
+* **SMS:** P1 emergencies only
+
+Incident communications follow a template specifying scope, impact, and resolution timeline. Post-mortems are shared via Confluence.
+
+---
+
+### **Q28. How are APIs secured and monitored?**
+
+APIs use OAuth 2.0 for authentication and JWT for session management.
+API gateways enforce rate limits and anomaly detection.
+Logs are stored in centralized SIEM systems for monitoring.
+Third-party API integrations undergo annual penetration testing.
+
+---
+
+### **Q29. What are the guidelines for using AI tools in the workplace?**
+
+AI tools may only be used for approved use cases documented in the AI Governance Policy.
+Employees must avoid entering confidential or customer data into third-party AI systems.
+All AI outputs are subject to human review before use in decision-making or communication.
+Data used to train internal models must comply with GDPR and company data policies.
+
+---
+
+### **Q30. How does IT manage digital identity verification for remote employees?**
+
+Remote onboarding requires video verification and cross-validation with government-issued IDs.
+New accounts are issued temporary credentials until verification is complete.
+Endpoint devices must be enrolled in MDM before accessing corporate networks.
+Geo-restrictions apply for certain systems to prevent unauthorized access from high-risk regions.

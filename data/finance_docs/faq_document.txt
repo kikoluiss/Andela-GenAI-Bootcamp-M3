@@ -1,0 +1,238 @@
+# **Corporate Financial FAQ – Accounting, Payroll, and Compliance**
+
+---
+
+### **Q1. How does the company handle employee expense reimbursements?**
+
+Employees must submit expense claims through the **Expense Management Portal** within 30 days of incurring a business-related cost. Receipts must be itemized, clearly showing the vendor, date, and total amount. Screenshots or credit card statements are not valid substitutes for receipts.
+
+Each claim must be categorized correctly (e.g., travel, meals, office supplies) and accompanied by the corresponding project or cost center code. Managers are responsible for reviewing and approving claims within five business days.
+
+Reimbursement cycles run twice monthly—on the 15th and 30th. Approved claims are automatically transferred to the Payroll Department for payment. Employees typically receive reimbursement in the next scheduled payroll run. Late or incomplete submissions may be deferred to the following month.
+
+Expense violations, such as personal purchases or alcohol charges without client justification, are flagged by the Finance Audit Team and may result in deductions or disciplinary action.
+
+---
+
+### **Q2. What is the procedure for payroll corrections or adjustments?**
+
+If an employee identifies a payroll error (e.g., incorrect hours, missed deductions, benefit discrepancies), they should immediately contact the **Payroll Operations Team** via the Payroll Helpdesk.
+
+Payroll corrections must be requested before the 20th of each month to be processed in the current pay cycle. Adjustments reported after payroll cutoff are automatically queued for inclusion in the next cycle.
+
+Common corrections include:
+
+* Retroactive overtime payments
+* Benefit contribution recalculations
+* Commission reconciliation
+* Tax withholding adjustments
+
+All corrections are logged and tracked for compliance under internal control framework **FCP-301 (“Payroll Accuracy Standards”)**. In cases of overpayment, Finance will recoup the difference through subsequent deductions, with prior written notice to the employee.
+
+---
+
+### **Q3. How does the organization manage travel advances and reimbursements?**
+
+Employees traveling for business purposes may request a travel advance for anticipated costs exceeding $1,000. All requests must be submitted via the Travel Authorization Form (TAF) at least two weeks before departure.
+
+Once approved by the department head and Finance Controller, funds are transferred to the employee’s payroll-linked bank account. Employees must submit a **Travel Reconciliation Report** within 10 days of returning.
+
+If actual expenses exceed the advance, Finance reimburses the difference upon approval. If unspent funds remain, the employee must repay the balance to the corporate account. Repeated noncompliance with reconciliation deadlines may result in suspension of travel privileges.
+
+---
+
+### **Q4. How are vendor invoices processed and paid?**
+
+All vendor invoices must be sent to **[ap@company.com](mailto:ap@company.com)** and include a valid purchase order (PO) number.
+The **Accounts Payable (AP)** team validates invoices against the PO and receiving documentation. Payment terms are standardized as **Net 30**, unless otherwise negotiated in the vendor agreement.
+
+Invoices without PO references or incomplete documentation are returned to the requestor for correction.
+Once validated, payments are processed through the company’s ERP system (SAP/Oracle) every Tuesday and Thursday.
+
+Urgent payments outside the normal cycle require Director-level approval and justification.
+Vendors can track invoice status through the Supplier Portal and will receive email confirmation once payment is disbursed.
+
+---
+
+### **Q5. What internal controls ensure financial accuracy and fraud prevention?**
+
+The Finance Department enforces a **three-tier internal control system** aligned with **SOX (Sarbanes-Oxley)** compliance:
+
+1. **Segregation of Duties:** No individual has authority over authorization, recording, and asset custody simultaneously.
+2. **Dual Authorization:** All payments above $10,000 require two executive approvals.
+3. **Periodic Reconciliation:** Accounts are reconciled monthly by independent reviewers.
+
+Automated monitoring systems detect anomalies such as duplicate invoices, vendor impersonation, or round-dollar transactions.
+Annual internal audits and semi-annual external audits validate adherence to internal control policies.
+
+---
+
+### **Q6. What is the policy for employee bonuses and incentive payouts?**
+
+Bonuses are governed by the **Performance Compensation Policy (PCP-202)**. Eligibility and payout amounts depend on performance ratings, corporate profitability, and department budgets.
+
+Bonus calculations are finalized by the Compensation Committee in consultation with HR and Finance.
+Bonuses are disbursed in the March payroll following the fiscal year-end review.
+All payouts are subject to statutory deductions, including income tax and social security.
+
+Employees who resign or are terminated before bonus disbursement are ineligible unless explicitly stated in their contract.
+
+---
+
+### **Q7. How are financial records retained and archived?**
+
+Financial records are retained for **seven years** in compliance with legal and tax regulations.
+Records include invoices, journal entries, bank statements, payroll reports, and audit documentation.
+
+All records are stored in encrypted digital archives with role-based access. Hard copies (when required by jurisdiction) are secured in Finance-controlled facilities.
+Disposal of old records is approved by the **Compliance Officer** and verified by an external shredding vendor.
+
+---
+
+### **Q8. How does the organization ensure tax compliance across multiple jurisdictions?**
+
+The company maintains a centralized **Tax Compliance Office (TCO)** responsible for coordinating corporate, payroll, and indirect taxes (VAT/GST).
+
+Tax obligations are reviewed monthly using automated reconciliation between accounting and tax systems. Country-specific filings are submitted by local accounting partners under the supervision of TCO.
+
+Transfer pricing documentation follows OECD guidelines. Cross-border intercompany transactions are benchmarked annually for arm’s length pricing.
+
+The TCO also monitors legislative changes to ensure compliance with emerging tax reforms such as digital service taxes or e-invoicing mandates.
+
+---
+
+### **Q9. What is the company’s budgeting and forecasting process?**
+
+Each fiscal year begins with a three-phase budgeting process:
+
+1. **Departmental Submission:** Cost center managers submit forecasts for operating and capital expenses.
+2. **Finance Consolidation:** Finance reviews assumptions, aligns them with historical data, and consolidates projections.
+3. **Executive Approval:** The CFO and CEO approve final budgets before the start of Q1.
+
+Rolling forecasts are updated quarterly, incorporating actual spend and revenue trends.
+Variance analysis is presented monthly to department heads, identifying deviations exceeding ±5% of the approved budget.
+
+---
+
+### **Q10. How are financial risks identified and mitigated?**
+
+The **Enterprise Risk Management (ERM)** framework classifies risks into market, credit, liquidity, and operational categories.
+Each risk is quantified based on impact and likelihood, then assigned mitigation strategies.
+
+* **Market Risks:** Hedged via forward contracts and diversification.
+* **Credit Risks:** Managed by evaluating counterparty credit ratings and monitoring receivables aging.
+* **Liquidity Risks:** Mitigated through cash flow forecasting and maintaining minimum reserve thresholds.
+* **Operational Risks:** Controlled by robust internal controls and automated reconciliation.
+
+Risk reports are reviewed quarterly by the Audit Committee and annually by external auditors.
+
+---
+
+### **Q11. How does Finance collaborate with HR for payroll and benefits administration?**
+
+The Finance and HR departments share a unified payroll management system integrated with the HRIS platform.
+HR inputs employee data (salaries, benefits, time-off balances), while Finance handles tax deductions, payments, and accounting entries.
+
+Monthly reconciliation ensures alignment between HR and Finance records.
+Both teams coordinate on benefits administration, such as pension contributions, insurance premiums, and leave encashments.
+
+Any discrepancies identified during reconciliation are documented, escalated, and resolved before payroll cutoff.
+
+---
+
+### **Q12. What are the company’s policies for procurement and purchase approvals?**
+
+Procurement follows the **Procurement Governance Framework (PGF-110)**:
+
+* Purchases under $1,000 may be approved by direct managers.
+* Purchases between $1,000–$10,000 require department head approval.
+* Purchases above $10,000 require Finance and Executive review.
+
+All procurement requests must originate from approved vendors listed in the Vendor Master Database.
+Off-contract spending requires justification and procurement exception approval.
+
+---
+
+### **Q13. How does Finance ensure ethical standards and transparency?**
+
+The Finance department adheres to the **Code of Financial Ethics (CFE-001)**, emphasizing integrity, transparency, and objectivity.
+Employees must declare any conflicts of interest annually.
+All financial disclosures follow International Financial Reporting Standards (IFRS).
+
+Whistleblower mechanisms allow employees to report unethical conduct confidentially. The Compliance Office investigates all allegations with zero tolerance for retaliation.
+
+---
+
+### **Q14. How are intercompany transactions recorded and reconciled?**
+
+Intercompany transactions—such as shared services, royalties, and management fees—are recorded through the **Intercompany Clearing Module** within the ERP.
+Balances are reconciled monthly using the “mirror entry” method between subsidiaries.
+Differences are investigated and adjusted in the subsequent closing period.
+
+Annual true-ups ensure that intercompany margins align with transfer pricing documentation and tax regulations.
+
+---
+
+### **Q15. What is the procedure for year-end financial closing?**
+
+The year-end close follows a detailed checklist that spans 20 working days:
+
+* Day 1–5: Preliminary accruals and expense cutoffs.
+* Day 6–10: Fixed asset reconciliation and depreciation schedules.
+* Day 11–15: Intercompany elimination and consolidation.
+* Day 16–20: Final adjustments and audit preparation.
+
+Each department submits confirmation statements verifying completeness and accuracy.
+External auditors begin fieldwork in the second week of January, with audited financial statements issued by March 31.
+
+---
+
+### **Q16. How are corporate credit cards managed and reconciled?**
+
+Corporate cards are issued to employees at Director level and above, or to frequent travelers.
+Monthly statements are reconciled through the Expense Portal by the 10th of each month.
+Cardholders must attach receipts and categorize expenses accurately.
+
+The Finance Controller reviews reconciliations for anomalies. Late submissions result in card suspension until compliance is restored.
+Personal charges are strictly prohibited and may result in reimbursement recovery or disciplinary action.
+
+---
+
+### **Q17. How does the company handle donations or charitable contributions?**
+
+Charitable contributions must align with the company’s **Corporate Social Responsibility (CSR)** policy.
+All donations require approval from the CSR Committee and Finance Department.
+Finance verifies the recipient’s registration status and ensures compliance with tax deductibility rules.
+
+Contributions above $10,000 are disclosed in the annual CSR report.
+
+---
+
+### **Q18. How are audit findings tracked and resolved?**
+
+Audit findings—whether internal or external—are logged in the **Audit Issue Tracker (AIT)**.
+Each finding is assigned an owner, deadline, and corrective action plan.
+Progress is monitored biweekly until closure.
+Unresolved findings beyond the due date are escalated to the CFO and Audit Committee.
+
+Quarterly updates are reported to executive leadership.
+
+---
+
+### **Q19. How are financial systems integrated with other departments?**
+
+Finance systems interface with HR (for payroll), Procurement (for purchasing), and Operations (for cost tracking).
+These integrations are managed through secure APIs, ensuring real-time data synchronization.
+All inter-system transactions are encrypted and logged.
+
+Periodic reconciliation between modules ensures data consistency across departments.
+
+---
+
+### **Q20. How does Finance support business units in strategic decision-making?**
+
+Finance partners with business leaders to provide analytical insights, financial modeling, and cost optimization recommendations.
+Business Partnering Analysts attend monthly review meetings to interpret trends and propose corrective actions.
+Dashboards display KPIs such as margin contribution, operating costs, and ROI by project.
+
+This collaboration strengthens financial discipline and aligns spending with strategic objectives.
